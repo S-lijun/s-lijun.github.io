@@ -11,7 +11,7 @@ subtitle: >
 
 profile:
   align: right
-  image: human_robot.jpg
+  image: saved-image-file_000000006ab081f693f68128c891dd89.jpg
   image_circular: false
   more_info:
 
