@@ -2,10 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects
+description:
 nav: true
 nav_order: 3
-display_categories: [research]
 horizontal: false
 ---
 
