@@ -2,7 +2,12 @@
 layout: about
 title: about
 permalink: /
-subtitle: M.S. in Engineering Data Analytics and Statistics | <a href="https://washu.edu/">Washington University in St. Louis</a>
+subtitle: >
+  M.S. in Engineering Data Analytics and Statistics |
+  <a href="https://washu.edu/">Washington University in St. Louis</a>
+  <br>
+  Email: <a href="mailto:jayden@wustl.edu">jayden@wustl.edu</a> /
+  <a href="mailto:lijayden1015@gmail.com">lijayden1015@gmail.com</a>
 
 profile:
   align: right
