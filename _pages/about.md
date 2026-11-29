@@ -33,7 +33,7 @@ latest_posts:
 
 I am a master's student in Engineering Data Analytics and Statistics at Washington University in St. Louis, advised by [Prof. Hussein Sibai](https://engineering.washu.edu/faculty/Hussein-Sibai.html). I received my B.S. in Data Science from WashU and my B.A. in Mathematics and Economics from Willamette University, where I conducted research in mathematics advised by [Prof. Josh Laison](https://people.willamette.edu/~jlaison/index.html).
 
-My research interests lie in robot safety, human behavioral modeling, and human-aware robotic systems. Specifically, I work on learning-based safety filtering for humanoid locomotion, multimodal perception for safe robot navigation, and machine learning for human behavioral understanding. My long-term goal is to develop autonomous robotic systems that can understand human behavior and safely interact with humans in real-world environments.
+My research interests lie in robot safety, human behavioral modeling, and human-aware robotic systems. Specifically, I work on learning-based safety filtering for humanoid locomotion, multimodal perception for safe robot navigation, and machine learning for human behavioral understanding. My long-term goal is to develop autonomous systems that can understand human behavior and safely interact with humans in real-world environments.
 
 ## Research Interests
 
