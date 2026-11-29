@@ -4,5 +4,5 @@ title: CV
 permalink: /cv/
 nav: true
 nav_order: 4
-redirect: /assets/pdf/Junyi_Li_CV.pdf
+redirect: /assets/pdf/Jayden_Li_CV.pdf
 ---
