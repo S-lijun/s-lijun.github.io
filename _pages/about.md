@@ -18,7 +18,7 @@ profile:
     <p>St. Louis, Missouri, USA</p>
 
 selected_papers: true
-social: true
+social: false
 
 announcements:
   enabled: false
